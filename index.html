@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>SUBSCRIPTIONS · chenpuqi1</title><meta name="description" content="Claude, ChatGPT and Google AI official application links, curated by @chenpuqi1."><meta name="theme-color" content="#ffffff"><meta property="og:title" content="Claude Ultra, GPT-6.3 Astra &amp; Gemini Pro for $0"><meta property="og:description" content="6 months of Claude Ultra, 6 months of ChatGPT Pro &amp; a year of Google AI Pro. The official links, 3 steps away"><meta property="og:image" content="./art/ul-claude.webp"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Claude Ultra, GPT-6.3 Astra &amp; Gemini Pro for $0"><meta name="twitter:description" content="6 months of Claude Ultra, 6 months of ChatGPT Pro &amp; a year of Google AI Pro. The official links, 3 steps away"><meta name="twitter:image" content="./art/ul-claude.webp"><link rel="icon" href="./art/dino.png?v=7b445fec">
+<link rel="preload" as="image" href="./art/ul-claude.webp?v=0d602187"><style>
+@font-face{font-family:Host;font-weight:300 800;src:url(./fonts/host-vf.woff2) format('woff2');font-display:swap}
+@font-face{font-family:JBM;font-weight:400;src:url(./fonts/jbm-400.woff2) format('woff2');font-display:swap}
+:root{--ink:#1b1a1d;--mut:#6d6b72;--soft:#f4f4f6;--line:#e6e5ea;--mono:JBM,ui-monospace,Consolas,monospace;--sans:Host,system-ui,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:#fff;color:var(--ink);font:450 16px/1.45 var(--sans);overflow-x:hidden}
+body.lock{overflow:hidden}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid #7a9dff;outline-offset:2px}
+.pix{image-rendering:pixelated}
+.wrap{max-width:1264px;margin:0 auto;padding:0 32px}
+
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.8);backdrop-filter:saturate(1.8) blur(22px);-webkit-backdrop-filter:saturate(1.8) blur(22px)}
+.nav .wrap{display:flex;align-items:center;gap:30px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font:700 18px/1 var(--sans);letter-spacing:-.02em}.brand img{width:35px;height:26px}
+.tabs{display:flex;gap:24px;font:500 15px/1 var(--sans);color:var(--mut)}.tabs a{padding:14px 0;white-space:nowrap}.tabs a:hover,.tabs .on{color:var(--ink)}.tabs .on{font-weight:640}
+.seg{position:relative;display:grid;grid-template-columns:1fr 1fr;margin-left:auto;padding:4px;border-radius:14px;background:#ededf0}
+.seg::before{content:"";position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:10px;background:#fff;box-shadow:0 1px 2px rgba(20,18,30,.16),0 3px 10px rgba(20,18,30,.08);transition:transform .3s cubic-bezier(.3,1.2,.4,1)}.seg.ag::before{transform:translateX(100%)}
+.seg button{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 16px;font:600 15px/1 var(--sans);letter-spacing:-.01em;color:var(--mut);white-space:nowrap}.seg button[aria-pressed=true]{color:var(--ink)}.seg img{width:19px;height:19px}
+
+.hero{display:flex;align-items:flex-end;justify-content:space-between;gap:48px;padding:44px 0 34px}
+h1{margin:0;font:680 clamp(48px,6.6vw,94px)/.9 var(--sans);letter-spacing:-.058em;white-space:nowrap}h1 span{color:#a3a1aa}h1 i{font-style:normal;display:inline-block}.ph{display:none}
+.hero p{margin:0 0 9px;max-width:372px;font-size:19px;line-height:1.38;color:var(--mut);text-wrap:balance}
+
+/* packs: every pack is a 3D scene from kit/art/pt, the second picture is the same scene with its light on */
+.packs{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
+.pk{position:relative;grid-column:span 3;aspect-ratio:288/302;border-radius:30px;overflow:hidden;color:#fff;text-align:left;background:var(--bg);display:flex;flex-direction:column;justify-content:flex-end;padding:22px;isolation:isolate;transform:translateZ(0);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}
+.pk:hover{transform:translateY(-5px);box-shadow:0 26px 44px -22px rgba(20,10,30,.5)}
+.pk picture{position:absolute;inset:0;z-index:-2}.pk img.art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% var(--y,0%);transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}.pk:hover img.art{transform:scale(1.035)}
+.pk picture{transition:opacity .55s}.pk .lit,.pk.is-cc .art-ag,.pk.is-ag .art-cc{opacity:0}.pk.is-cc:hover .art-cc.lit,.pk.is-cc[aria-pressed=true] .art-cc.lit,.pk.is-ag:hover .art-ag.lit,.pk.is-ag[aria-pressed=true] .art-ag.lit{opacity:1}
+.pk::before{content:"";position:absolute;z-index:-1;inset:46% 0 0;background:linear-gradient(transparent,color-mix(in srgb,var(--sh) 86%,transparent))}
+.pk::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.10);pointer-events:none}
+.pk b{font:670 26px/1.04 var(--sans);letter-spacing:-.038em}.pk small{margin-top:6px;max-width:calc(100% - 92px);font:500 15px/1.28 var(--sans);letter-spacing:-.008em;opacity:.94;text-wrap:balance}
+.pk .ld{position:absolute;right:18px;bottom:20px;display:flex;align-items:center;gap:6px;height:38px;padding:0 15px;border-radius:19px;background:rgba(255,255,255,.17);backdrop-filter:blur(14px) saturate(1.5);-webkit-backdrop-filter:blur(14px) saturate(1.5);font:640 14.5px/1 var(--sans);transition:background .2s,color .2s}.pk:hover .ld{background:#fff;color:#1b1a1d}
+.pk .ld svg{width:15px;height:15px;display:none}.pk[aria-pressed=true] .ld svg{display:block}.pk[aria-pressed=true] .ld{background:#fff;color:#1b1a1d}.pk .ld i{font-style:normal}
+.pk .fan{display:flex;margin-bottom:12px;font-size:31px;opacity:0;transform:translateY(8px);transition:opacity .3s,transform .3s}.pk .fan .ai{margin-right:5px}.pk:hover .fan{opacity:1;transform:none}
+.pk.ink{color:#1b1406}.pk.ink .ld{background:rgba(27,20,6,.12)}.pk.ink small{opacity:1}
+.pk.big{grid-column:span 8;aspect-ratio:795/372;justify-content:flex-start;padding:3.7% 10.6%}.pk.big::before{inset:0 0 62%;background:none}.pk.big b{font-size:clamp(34px,4.5vw,60px);letter-spacing:-.052em}.pk.big small{margin-top:9px;font-size:clamp(15px,1.45vw,19.5px)}.pk.big .fan{display:none}
+.pk.big .ld{top:10%;bottom:auto;right:10.6%;height:50px;padding:0 24px;border-radius:25px;font-size:17px;gap:8px}
+.pk.mid{grid-column:span 4;aspect-ratio:auto;height:100%;padding:28px}.pk.mid b{font-size:clamp(28px,2.9vw,41px);letter-spacing:-.048em}.pk.mid small{font-size:17px}.pk.mid .ld{right:24px;bottom:26px;height:42px;padding:0 18px;border-radius:21px;font-size:15.5px}
+
+/* shelves */
+.shelf{padding-top:92px}
+.shelf header{display:flex;align-items:baseline;gap:18px;margin-bottom:14px}
+.shelf h2{margin:0;font:680 40px/1 var(--sans);letter-spacing:-.048em}.shelf header p{margin:0;font-size:17.5px;color:var(--mut)}
+.list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:44px}
+.it{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:15px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.it .op{display:contents;text-align:left}.it .ai{font-size:64px;transition:transform .25s cubic-bezier(.2,1.2,.3,1)}.it:hover .ai{transform:scale(1.06)}
+.it b{display:block;font:630 17px/1.2 var(--sans);letter-spacing:-.022em}.it small{display:block;margin-top:3px;font:450 14.5px/1.32 var(--sans);color:var(--mut)}
+.ad{display:inline-flex;align-items:center;justify-content:center;min-width:68px;height:36px;padding:0 14px;border-radius:18px;background:#ededf0;font:640 14.5px/1 var(--sans);transition:background .15s,color .15s}.ad:hover{background:#dfdfe4}.ad.on{background:var(--ink);color:#fff}
+
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:100px}
+.how div{padding:30px;border-radius:26px;background:var(--soft)}.how b{display:block;font:670 26px/1.1 var(--sans);letter-spacing:-.04em}.how p{margin:8px 0 0;font-size:17px;color:var(--mut)}
+footer{padding:90px 0 170px;color:var(--mut);font-size:15px}footer a{color:var(--ink);font-weight:600}
+
+/* dock */
+.dock{position:fixed;z-index:30;left:0;right:0;bottom:18px;width:max-content;margin:0 auto;display:flex;align-items:flex-end;gap:14px;max-width:calc(100vw - 24px);padding:10px;border-radius:29px;background:rgba(250,249,252,.62);backdrop-filter:saturate(1.9) blur(30px);-webkit-backdrop-filter:saturate(1.9) blur(30px);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 0 1px rgba(255,255,255,.5),0 0 0 .5px rgba(30,20,50,.2),0 18px 50px -8px rgba(40,20,60,.34)}
+.dock .in{display:flex;align-items:flex-end;gap:8px;height:56px;min-width:0}
+.dock .in button{flex:none;display:block;width:1em;height:1em;line-height:0;font-size:56px;transform-origin:50% 100%;transition:transform .12s ease-out,margin .12s ease-out}
+.dock .more{display:grid!important;place-items:center;width:56px;height:56px;border-radius:14px;background:rgba(255,255,255,.75);font:640 17px/1 var(--sans)!important}
+.dock .em{align-self:center;padding:0 10px 0 14px;font-size:16px;color:#57545e;white-space:nowrap}
+.go{flex:none;display:flex;align-items:center;gap:13px;height:56px;padding:0 24px 0 20px;border-radius:19px;background:var(--ink);color:#fff;text-align:left;transition:transform .1s}.go:hover{background:#000}.go:active{transform:scale(.97)}.go.ok{background:#1b8a4b}
+.go svg{width:23px;height:23px}.go b{display:block;font:650 17.5px/1 var(--sans);letter-spacing:-.02em}.go small{display:block;margin-top:5px;font:450 13px/1 var(--sans);opacity:.78;white-space:nowrap}
+
+/* sheet */
+.sh{position:fixed;inset:0;z-index:40;display:grid;place-items:center;padding:24px;background:rgba(30,24,40,.34);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;pointer-events:none;transition:opacity .2s}.sh.up{opacity:1;pointer-events:auto}
+.card{position:relative;width:100%;max-width:680px;max-height:calc(100dvh - 48px);overflow:auto;padding:36px;border-radius:34px;background:#fff;box-shadow:0 40px 100px rgba(30,10,50,.35);transform:translateY(24px) scale(.97);transition:transform .32s cubic-bezier(.2,1.1,.3,1)}.sh.up .card{transform:none}
+.card .hd{display:flex;gap:24px;align-items:center}.card .hd .ai{font-size:116px}.card h3{margin:0;font:680 35px/1.02 var(--sans);letter-spacing:-.048em}.card .by{margin:8px 0 14px;color:var(--mut)}
+.card .hd .ad{height:42px;min-width:124px;border-radius:21px;background:var(--ink);color:#fff;font-size:16px}.card .hd .ad.on{background:#ededf0;color:var(--ink)}
+.card .wt{margin:26px 0 0;font:500 20px/1.35 var(--sans);letter-spacing:-.015em;text-wrap:pretty}
+.card dl{display:grid;grid-template-columns:112px minmax(0,1fr);gap:11px 16px;margin:24px 0 0;font-size:16px}.card dt{color:var(--mut)}.card dd{margin:0}
+.cd{margin-top:24px;border-radius:20px;background:#17151b;color:#f2eff7;overflow:hidden}.cd div{display:flex;align-items:center;justify-content:space-between;padding:8px 8px 0 20px;font:450 14px/1 var(--sans);color:#aaa5b5}.cd div button{height:38px;padding:0 15px;border-radius:12px;background:#2c2934;color:#fff;font:600 14px/1 var(--sans)}.cd div button.ok{background:#1b8a4b}
+.cd pre{margin:0;padding:10px 20px 20px;max-height:210px;overflow:auto;font:400 13.5px/1.55 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}
+.x{position:absolute;right:18px;top:18px;width:40px;height:40px;border-radius:50%;background:#ededf0;font:500 22px/1 var(--sans)}
+
+@media (max-width:1080px){.list{grid-template-columns:repeat(2,minmax(0,1fr))}.pk{grid-column:span 6}.pk small{font-size:17px}.pk b{font-size:34px}.pk.mid .fan{display:none}.pk.big .ld{height:42px;padding:0 18px;font-size:15px}.nav .wrap{gap:20px}.tabs{gap:18px}}
+@media (min-width:761px) and (max-width:900px){.pk.big{grid-column:span 12}.pk.big b{font-size:52px}.pk.big small{font-size:18px}.pk.mid{grid-column:span 12;height:auto;aspect-ratio:756/400;--y:20%}}
+@media (max-width:760px){
+  .wrap{padding:0 18px}.nav .wrap{height:auto;flex-wrap:wrap;gap:0 14px;padding-top:6px;padding-bottom:10px}.brand span{display:none}.tabs{gap:17px;font-size:14.5px}.seg{width:100%;margin:2px 0 0}.seg button{height:42px}
+  html{scroll-padding-top:120px}.hero{display:block;padding:28px 0 24px}h1{font-size:min(14.6vw,76px)}.ph{display:inline}.hero p{margin-top:16px;font-size:18px}
+  .packs{gap:12px}.pk{aspect-ratio:171/224;border-radius:25px;padding:15px;background:var(--sh)}.pk:not(.big):not(.mid) img.art{height:auto;aspect-ratio:.96;bottom:auto}.pk:not(.big):not(.mid)::before{inset:44% 0 0;background:linear-gradient(transparent,var(--sh) 64%)}.pk.big{background:var(--bg)}.pk b{font-size:20.5px}.pk small{font-size:13.5px;max-width:none;margin-top:4px}.pk .fan{display:none}.pk .ld{display:none}.pk[aria-pressed=true] .ld{display:flex;right:12px;bottom:auto;top:12px;width:34px;height:34px;padding:0;justify-content:center;font-size:0;gap:0}
+  .pk.big{grid-column:span 12;aspect-ratio:354/300;padding:20px 22px}.pk.big b{font-size:43px}.pk.big small{font-size:16px;max-width:132px}.pk.big .ld,.pk.big[aria-pressed=true] .ld{display:flex;width:auto;right:16px;top:auto;bottom:16px;height:44px;padding:0 18px;font-size:15.5px;gap:6px}
+  .pk.mid{grid-column:span 12;aspect-ratio:354/290;height:auto;padding:20px 22px;--y:22%}.pk.mid b{font-size:36px}.pk.mid small{font-size:16px}.pk.mid .ld,.pk.mid[aria-pressed=true] .ld{display:flex;width:auto;right:16px;top:auto;bottom:18px;height:44px;padding:0 18px;font-size:15.5px;gap:6px}
+  .shelf{padding-top:64px}.shelf header{display:block}.shelf h2{font-size:36px}.shelf header p{margin-top:8px}.list{grid-template-columns:1fr}
+  .how{grid-template-columns:1fr;margin-top:70px}footer{padding:60px 0 150px}
+  .dock{left:10px;right:10px;bottom:10px;width:auto;margin:0;max-width:none;justify-content:space-between;padding:8px;border-radius:26px}.dock .in{padding-left:4px;height:54px;align-items:center}.dock .in button{font-size:40px;margin-right:-22px;border-radius:10px}.dock .in button:nth-child(n+5){display:none}.dock .more{display:none!important}.dock .em{padding:0 8px;font-size:15px}.go{height:54px;padding:0 18px 0 15px}
+  .sh{padding:0;place-items:end stretch}.card{max-width:none;max-height:90dvh;padding:26px 20px 28px;border-radius:30px 30px 0 0;transform:translateY(100%)}.card .hd{gap:17px}.card .hd .ai{font-size:88px}.card h3{font-size:27px;padding-right:38px}.card .by{margin:6px 0 11px;font-size:15px}.card dl{grid-template-columns:1fr;gap:2px}.card dd{margin-bottom:12px}
+}
+@media (max-width:350px){.nav .wrap{column-gap:8px}.tabs{gap:11px;font-size:13px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/* 8 page tabs since SUBSCRIPTIONS (2026-12-20): between 761 and 1179 px the row scrolls too, the open tab in view */
+@media (min-width:761px) and (max-width:1179px){html .nav .tabs{flex:1 1 auto;overflow-x:auto;scrollbar-width:none;min-width:0;justify-content:flex-start;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent)}html .nav .tabs::-webkit-scrollbar{display:none}html .nav .tabs::after{content:"";flex:0 0 14px}html .nav .seg{flex:none}}
+/* 5 page tabs since SHRINK joined */
+@media (max-width:1080px) and (min-width:761px){.tabs{gap:15px}.nav .wrap{gap:14px}}
+@media (max-width:900px) and (min-width:761px){.brand span{display:none}}
+@media (max-width:760px){.nav .wrap{column-gap:13px}.tabs{flex:1;justify-content:space-between;gap:6px;font-size:13.8px}}
+@media (max-width:350px){.nav .wrap{column-gap:9px}.tabs{gap:4px;font-size:11.8px;letter-spacing:-.02em}.brand img{width:30px;height:22px}}
+/* 6 page tabs since SABOTAGE joined: on a phone the row scrolls, the open tab is always in view */
+@media (max-width:1080px) and (min-width:761px){.nav .tabs{gap:13px;font-size:14px}.nav .brand span{display:none}}
+@media (max-width:760px){
+  .nav .tabs{overflow-x:auto;scrollbar-width:none;min-width:0;justify-content:flex-start;gap:15px;font-size:14px;letter-spacing:0;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent)}
+  .nav .tabs::-webkit-scrollbar{display:none}
+  .nav .tabs::after{content:"";flex:0 0 14px}
+}
+
+/* nolimitai.app/ultra: the GOD MODE page's own CSS comes first (build.py), this file only adds the unlock page */
+:root{--acc:#d97757;--ok:#1b8a4b;--warn:#b4441c}
+.nav .wrap{justify-content:space-between}
+.tp{display:flex;align-items:center;gap:9px;height:40px;padding:0 15px;border-radius:14px;background:#ededf0;font:500 15px/1 var(--mono);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.tp i,.ck i{width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 0 rgba(217,119,87,.55);animation:pul 1.6s infinite}
+@keyframes pul{70%{box-shadow:0 0 0 7px rgba(217,119,87,0)}100%{box-shadow:0 0 0 0 rgba(217,119,87,0)}}
+
+.top{display:grid;grid-template-columns:minmax(0,1fr) 484px;align-items:start;gap:56px;padding:46px 0 10px}
+.top h1{margin:0;white-space:nowrap;font-size:clamp(52px,6.1vw,88px);line-height:.92}
+.top .sub{margin:20px 0 0;max-width:450px;font-size:16px;line-height:1.45;color:var(--mut);text-wrap:balance}
+[hidden]{display:none!important}
+.hr{min-width:0}
+.clock{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:14px;padding:13px 13px 13px 20px;border-radius:24px;background:var(--soft)}
+.ck span{line-height:1.2}
+.ck{display:flex;align-items:center;gap:9px;font:500 13.5px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.cd3{display:flex;align-items:flex-start;gap:5px}.cd3 span{display:grid;justify-items:center;gap:6px}.cd3 small{font:500 10.5px/1 var(--mono);letter-spacing:.07em;text-transform:uppercase;color:#a3a1aa}
+.cd3 b{display:grid;place-items:center;width:62px;height:64px;border-radius:17px;background:var(--ink);color:#fff;font:640 34px/1 var(--sans);letter-spacing:-.04em;font-variant-numeric:tabular-nums;box-shadow:inset 0 -32px 0 rgba(255,255,255,.045),0 12px 24px -12px rgba(20,10,30,.55)}
+.cd3 em{font:600 26px/64px var(--sans);font-style:normal;color:#c4c2ca}
+.ckl{margin-bottom:16px}
+.brands{display:flex;align-items:center;gap:8px;margin-top:28px}.brands span{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:var(--lb)}.brands img{width:25px;height:25px}.brands small{margin-left:8px;font-size:15px;color:var(--mut)}
+.cd3.low b{background:#2b1b17;color:#ffd9c9}
+
+/* the unlock card: the follow gate's card from /shrink, turned into 3 steps */
+.wz{position:relative;padding:28px 28px 20px;border-radius:34px;background:#fff;box-shadow:inset 0 1px 0 #fff,0 0 0 .5px rgba(40,24,14,.16),0 40px 90px -24px rgba(60,30,12,.32);scroll-margin-top:84px}
+.wz.nudge{animation:ndg .5s cubic-bezier(.3,1.6,.5,1)}@keyframes ndg{30%{transform:translateX(-8px)}60%{transform:translateX(6px)}}
+.bar{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.bar i{position:relative;height:6px;border-radius:3px;background:#ededf0;overflow:hidden}
+.bar i::after{content:"";position:absolute;inset:0;width:0;border-radius:inherit;background:var(--ink);transition:width .6s cubic-bezier(.3,.9,.3,1)}
+.bar i.cur::after{width:22%;background:linear-gradient(90deg,var(--acc),#f0a27f)}.bar i.on::after{width:100%;background:var(--ink)}
+.wh{display:flex;justify-content:space-between;margin:14px 0 20px;font:500 13px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.st h2{margin:0;font:680 33px/1.02 var(--sans);letter-spacing:-.048em}
+.st>p{margin:10px 0 20px;font-size:17px;line-height:1.4;color:var(--mut);text-wrap:pretty}
+.st.in{animation:sin .45s cubic-bezier(.2,1,.3,1)}@keyframes sin{from{opacity:0;transform:translateX(18px)}}
+a.u{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px;text-decoration-color:#c9c7cf}
+.fld{position:relative;display:flex;align-items:center;gap:8px;height:62px;padding:0 8px 0 18px;border-radius:19px;background:var(--soft);box-shadow:inset 0 0 0 1.5px transparent;transition:box-shadow .2s,background .2s}
+.fld:focus-within{background:#fff;box-shadow:inset 0 0 0 1.5px #cfcdd6}
+.fld input{flex:1;min-width:0;height:100%;border:0;background:none;outline:0;font:500 16.5px/1 var(--sans);letter-spacing:-.01em;color:var(--ink)}
+.fld input::placeholder{color:#a9a6b0}
+.fi{display:none;width:26px;height:26px;border-radius:50%;background:var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12.5 4 4L18 8'/%3E%3C/svg%3E") center/16px no-repeat;flex:none}
+.fld.ok{background:#f0f8f3;box-shadow:inset 0 0 0 1.5px #9ccfb0}.fld.ok .fi{display:block;animation:pop .35s cubic-bezier(.2,1.6,.4,1)}
+.fld.bad{background:#fff6f1;box-shadow:inset 0 0 0 1.5px #f0b9a0}
+@keyframes pop{from{transform:scale(.3);opacity:0}}
+.pst{flex:none;height:46px;padding:0 17px;border-radius:14px;background:#fff;font:620 15px/1 var(--sans);box-shadow:0 0 0 .5px rgba(30,20,40,.18),0 2px 8px -3px rgba(30,20,40,.25);transition:transform .1s}.pst:active{transform:scale(.96)}
+.msg{min-height:22px;margin:10px 2px 14px;font:500 15px/1.35 var(--sans);color:var(--mut)}.msg.ok{color:var(--ok)}.msg.bad{color:var(--warn)}
+.msg.box{min-height:0;padding:13px 16px;border-radius:16px;background:#fff4ed;color:#8a3412}.msg.box.ok{background:#eef8f1;color:#146c3b}.msg:empty{min-height:0;margin:8px 0 0}
+.pb{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:60px;border-radius:20px;background:var(--ink);color:#fff;font:650 17.5px/1 var(--sans);letter-spacing:-.018em;transition:background .2s,color .2s,transform .1s}
+.pb:hover{background:#000}.pb:active{transform:scale(.985)}.pb svg{width:19px;height:19px}
+.pb:disabled{background:#f1f0f3;color:#a9a6b0;cursor:default;transform:none}
+.pb.wait{background:#f1f0f3;color:var(--ink)}.pb.wait svg{display:none}.pb.wait::before{content:"";width:17px;height:17px;border-radius:50%;border:2.5px solid #c9c7cf;border-top-color:var(--ink);animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+.sb{display:flex;align-items:center;justify-content:center;width:100%;height:54px;margin-top:10px;border-radius:18px;background:#ededf0;font:620 16.5px/1 var(--sans);transition:background .15s}.sb:hover{background:#e2e1e6}
+.who{display:flex;align-items:center;gap:13px;margin-bottom:16px}.who img,.who .avatar{width:54px;height:54px;border-radius:50%;background:#111;box-shadow:0 0 0 3px #fff,0 0 0 4px #ececf0}.who .avatar{display:grid;place-items:center;color:#fff;font:650 25px/1 var(--sans)}.who b{display:block;font:650 17px/1.2 var(--sans);letter-spacing:-.02em}.who small{display:block;margin-top:2px;font-size:14.5px;color:var(--mut)}
+.ls{display:grid;gap:8px}
+.row{display:grid;grid-template-columns:52px minmax(0,1fr) auto;align-items:center;gap:14px;padding:10px 10px 10px 10px;border-radius:20px;background:var(--soft);transition:background .15s,transform .1s}.row:hover{background:#ebeaef}.row:active{transform:scale(.99)}
+.row .lg{display:grid;place-items:center;width:52px;height:52px;border-radius:15px;background:var(--lb)}.row .lg img{width:28px;height:28px}
+.row b{display:block;font:650 17px/1.15 var(--sans);letter-spacing:-.022em}.row small{display:block;margin-top:3px;font-size:14px;line-height:1.3;color:var(--mut)}
+.row .go2{display:flex;align-items:center;gap:6px;height:40px;padding:0 16px;border-radius:14px;background:var(--ink);color:#fff;font:640 15px/1 var(--sans);white-space:nowrap}.row .go2 svg{width:13px;height:13px}
+.row.seen .go2{background:#e2e1e6;color:var(--ink)}
+.wf{display:flex;align-items:center;justify-content:space-between;min-height:30px;margin-top:16px;font-size:13.5px;color:#a3a1aa}.bk{height:30px;padding:0 4px;font:600 14.5px/1 var(--sans);color:var(--mut)}.bk:hover{color:var(--ink)}.bk[hidden]+span{margin-left:auto}
+
+/* what you unlock: three 3D covers rendered with kit/art/pt (scenes/ultra.glsl) */
+.shelf#unl{padding-top:84px}
+.offers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.of{position:relative;display:flex;flex-direction:column;justify-content:flex-end;aspect-ratio:864/960;padding:26px;border-radius:30px;overflow:hidden;isolation:isolate;color:#fff;background:var(--bg);transform:translateZ(0);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}
+.of:hover{transform:translateY(-5px);box-shadow:0 26px 44px -22px rgba(20,10,30,.5)}
+.of img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:filter 1.2s ease,transform 1.1s cubic-bezier(.2,.7,.2,1)}.of:hover img{transform:scale(1.035)}
+.of::before{content:"";position:absolute;z-index:-1;inset:50% 0 0;background:linear-gradient(transparent,color-mix(in srgb,var(--sh) 90%,transparent))}
+.of::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1);pointer-events:none}
+.of.ink{color:#1d140c}
+.of .tg{position:absolute;left:22px;top:22px;height:34px;padding:0 13px;border-radius:17px;display:flex;align-items:center;background:rgba(255,255,255,.16);backdrop-filter:blur(14px) saturate(1.5);-webkit-backdrop-filter:blur(14px) saturate(1.5);font:600 13px/1 var(--mono);letter-spacing:.06em}
+.of.ink .tg{background:rgba(29,20,12,.1)}
+.of b{font:680 34px/1 var(--sans);letter-spacing:-.045em}.of small{margin-top:8px;max-width:calc(100% - 104px);font:500 15.5px/1.3 var(--sans);opacity:.92;text-wrap:balance}
+.of .ld i{font-style:normal}.of .ld{position:absolute;right:20px;bottom:22px;display:flex;align-items:center;gap:7px;height:42px;padding:0 17px;border-radius:21px;background:rgba(255,255,255,.17);backdrop-filter:blur(14px) saturate(1.5);-webkit-backdrop-filter:blur(14px) saturate(1.5);font:640 15px/1 var(--sans);transition:background .25s,color .25s}
+.of.ink .ld{background:rgba(29,20,12,.12)}.of .ld svg{width:15px;height:15px}.of .ld .o{display:none}
+
+.unl .of .ld{background:#fff;color:#1b1a1d}.unl .of .ld .o{display:block}.unl .of .ld .c{display:none}.unl .of.ink .ld{background:#1d140c;color:#fff}
+.unl .of.flash::after{background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.5) 50%,transparent 70%) -100% 0/250% 100% no-repeat;animation:swp 1.1s .15s ease-out both}
+@keyframes swp{to{background-position:200% 0}}
+.how{margin-top:84px}.how b{font-size:24px}
+footer a{white-space:nowrap}
+
+@media (max-width:1080px){.top{grid-template-columns:minmax(0,1fr) 440px;gap:36px}.of b{font-size:28px}.of small{font-size:14.5px;max-width:none}.of .ld{display:none}.unl .of .ld{display:flex;position:static;align-self:flex-start;margin-top:14px}}
+@media (max-width:900px){.top{grid-template-columns:1fr}.wz{max-width:560px}}
+@media (max-width:760px){
+  .nav .wrap{flex-wrap:nowrap;height:58px;padding-top:0;padding-bottom:0}.brand span{display:inline}.tp{height:36px;padding:0 12px;font-size:14px}
+  .top{gap:22px;padding:22px 0 0}.top h1{font-size:min(12.6vw,62px);white-space:normal}.top .sub{display:none}
+  .brands{display:none}.clock{padding:11px 11px 11px 15px;border-radius:22px;margin-bottom:12px}
+  .ck{font-size:11.5px;letter-spacing:.04em}.ck span{max-width:110px}.cd3{gap:3px}.cd3 b{width:50px;height:52px;border-radius:14px;font-size:28px}.cd3 em{font-size:20px;line-height:52px}.cd3 small{font-size:9.5px}
+  .wz{padding:22px 18px 14px;border-radius:30px;scroll-margin-top:70px}.st h2{font-size:29px}.st>p{font-size:16px;margin-bottom:16px}
+  .row{grid-template-columns:46px minmax(0,1fr) auto;gap:11px;padding:9px}.row .lg{width:46px;height:46px;border-radius:13px}.row .lg img{width:25px;height:25px}.row b{font-size:16px}.row small{font-size:13px}.row .go2{width:40px;height:40px;padding:0;justify-content:center;font-size:0;gap:0;border-radius:13px}.row .go2 svg{width:15px;height:15px}
+  .shelf#unl{padding-top:56px}
+  .offers{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:80%;gap:12px;margin:0 -18px;padding:0 18px 6px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 18px;scrollbar-width:none}.offers::-webkit-scrollbar{display:none}
+  .of{scroll-snap-align:start;padding:20px;border-radius:26px}.of b{font-size:29px}.of small{font-size:14.5px}.of .tg{left:16px;top:16px}
+  .how{margin-top:56px}footer{padding:56px 0 60px}
+}
+@media (max-width:370px){.cd3 b{width:44px;height:48px;font-size:25px}.cd3 em{line-height:48px}.brand span{display:none}}
+@media (prefers-reduced-motion:reduce){.tp i,.ck i{animation:none}.st.in,.wz.nudge{animation:none}}
+</style></head>
+<body>
+<header class="nav"><div class="wrap"><a class="brand" href="https://x.com/chenpuqi1" target="_blank" rel="noopener" aria-label="@chenpuqi1 on X"><img class="pix" src="./art/dino.png?v=7b445fec" alt=""><span>@chenpuqi1</span></a><a class="tp" href="#wz" aria-label="Time left"><i></i><span data-clock>24:00:00</span></a></div></header>
+<main class="wrap">
+  <section class="top">
+    <div class="hl">
+      <h1>Claude Ultra<br>GPT-6.3 Astra<br>Gemini Pro<br><span>for $0</span></h1>
+      <p class="sub">6 months of Claude Ultra, 6 months of ChatGPT Pro with GPT-6.3 Astra & a year of Google AI Pro. Straight from Anthropic, OpenAI & Google</p>
+      <div class="brands" id="brands" aria-hidden="true"></div>
+    </div>
+    <div class="hr">
+    <div class="clock" role="timer"><div class="ckl"><div class="ck"><i></i><span id="ckl">Finish the steps in</span></div></div><div class="cd3"><span><b id="hh">24</b><small>hours</small></span><em>:</em><span><b id="mm">00</b><small>min</small></span><em>:</em><span><b id="ss">00</b><small>sec</small></span></div></div>
+    <section class="wz" id="wz" aria-label="Unlock in 3 steps">
+      <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="wh"><span id="sk">Step 1 of 3</span><span id="dn">0 of 3 done</span></div>
+      <div class="st" data-s="1">
+        <h2>Paste your profile link</h2>
+        <p>Open <a class="u" href="https://x.com/chenpuqi1" target="_blank" rel="noopener" data-t="post">@chenpuqi1's profile</a>, tap Share, then Copy link & paste it here</p>
+        <div class="fld" id="fld"><input id="lnk" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="x.com/chenpuqi1" aria-label="Profile link" aria-describedby="m1"><span class="fi" aria-hidden="true"></span><button type="button" class="pst" id="pst">Paste</button></div>
+        <p class="msg" id="m1" aria-live="polite"></p>
+        <button type="button" class="pb" id="n1" disabled>Continue</button>
+      </div>
+      <div class="st" data-s="2" hidden>
+        <div class="who"><div class="avatar" aria-hidden="true">C</div><div><b>@chenpuqi1</b><small>Follow on X</small></div></div>
+        <h2>Follow on X</h2>
+        <p id="p2">Tap Follow, follow on X & come back here. Your links open right after</p>
+        <a class="pb" id="fol" href="https://x.com/intent/follow?screen_name=chenpuqi1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span id="fl">Follow @chenpuqi1</span></a>
+        <p class="msg" id="m2" aria-live="polite"></p>
+        <button type="button" class="sb" id="man" hidden>I followed, continue</button>
+      </div>
+      <div class="st" data-s="3" hidden>
+        <h2>Unlocked. Pick your plan</h2>
+        <p>Official AI offers and the YBQS token page</p>
+        <div class="ls" id="ls"></div>
+      </div>
+      <div class="wf"><button type="button" class="bk" id="bk" hidden>Back</button><span>Saved on this device</span></div>
+    </section>
+    </div>
+  </section>
+
+  <section class="shelf" id="unl"><header><h2>What you unlock</h2><p>Three official programs and an extra token link</p></header><div class="offers" id="offers"></div></section>
+
+  <section class="how" id="faq"><div><b>Is it real?</b><p>Yes. Every link opens the official form on claude.com, openai.com or gemini.google. We never see what you type there</p></div><div><b>Who gets it?</b><p>Claude Ultra & ChatGPT Pro: people who build or maintain open source, picked by Anthropic & OpenAI. Gemini: college students</p></div><div><b>Do I pay?</b><p>$0 if you get in. Gemini asks for a card & bills $19.99 a month after the free year unless you cancel</p></div></section>
+  <footer>Ultra offers by <a href="https://x.com/chenpuqi1" target="_blank" rel="noopener" data-t="xfoot">@chenpuqi1</a>. Offers checked on <span id="upd">Dec 20, 2026</span></footer>
+</main>
+<script>
+// anonymous stats: the same collector as the other tabs (/api/e on nolimitAI.app); every event of this page carries k = ultra / ul*
+// view = ultra. The funnel: ul1 = a good post link, ul2 = the follow step passed, ul3 = the first official form opened. Clicks = ul_<what>
+const track = (() => {
+  return () => {};
+  let sid;
+  try { sid = sessionStorage.getItem('nl_sid'); if (!sid) { sid = Math.random().toString(36).slice(2) + Date.now().toString(36); sessionStorage.setItem('nl_sid', sid); } }
+  catch (e) { sid = Math.random().toString(36).slice(2) + Date.now().toString(36); }
+  const send = (o, beacon) => { const body = JSON.stringify(Object.assign({sid}, o)); try { if (beacon && navigator.sendBeacon) navigator.sendBeacon('/api/e', body); else fetch('/api/e', {method: 'POST', body, keepalive: true}).catch(() => {}); } catch (e) {} };
+  let ref = ''; try { ref = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) {}
+  if (ref === location.hostname) ref = '';
+  send({t: 'view', k: 'ultra', ref});
+  let active = 0, since = document.visibilityState === 'visible' ? Date.now() : 0;
+  const flush = () => { if (since) { active += Date.now() - since; since = 0; } if (active > 0) { send({t: 'leave', k: 'ul', n: active}, true); active = 0; } };
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flush(); else since = Date.now(); });
+  addEventListener('pagehide', flush);
+  const marks = [25, 50, 75, 100], depth = () => { const d = (scrollY + innerHeight) / document.documentElement.scrollHeight * 100; while (marks.length && d >= marks[0] - .5) send({t: 'scroll', k: 'ul', n: marks.shift()}); };
+  addEventListener('scroll', () => requestAnimationFrame(depth), {passive: true}); addEventListener('load', depth);
+  const sent = new Set();
+  return (k, v) => { const s = /^sec(\d)$/.exec(k); if (s) { if (!sent.has(k)) { sent.add(k); send({t: 'sec', k: 'ul' + s[1]}); } return; } send({t: 'click', k: 'ul_' + k, v: v == null ? '' : String(v).slice(0, 80)}); };
+})();
+
+const ART = (n) => ({ 'ul-claude': './art/ul-claude.webp?v=0d602187', 'ul-openai': './art/ul-openai.webp?v=6ceee678', 'ul-gemini': './art/ul-gemini.webp?v=c7aec998' })[n], LOGO = (n) => ({ claude: './logos/claude.svg?v=38648daf', openai: './logos/openai.svg?v=54a79e33', gemini: './logos/gemini.svg?v=cae719b9', arena: './logos/arena.svg', ybqs: './logos/ybqs.svg' })[n];
+// nolimitai.app/ultra: 3 steps (a post link, a follow, the links) then the three official forms open.
+// The follow can't be seen from a page (nobody can without an X login): the step passes once the visitor left for X for MIN seconds, like the reference pages.
+// The 24 h window is real: progress lives on this device for 24 h after the first visit, then it starts over.
+const $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelectorAll(s)];
+const KEY = 'chenpuqi1_ultra1', WIN = 864e5, MIN = 5, GEMINI_END = Date.parse('2027-01-01T08:00:00Z');
+const OFFERS = [
+  { id: 'claude', name: 'Claude Ultra', tag: '6 MONTHS', line: '6 months free. For open-source devs & maintainers', row: '6 months · open-source devs', url: 'https://claude.com/contact-sales/claude-for-oss', lb: '#f1e6d6', bg: '#bba082', sh: '#c0a98d', ink: 1 },
+  { id: 'openai', name: 'GPT-6.3 Astra', tag: '6 MONTHS', line: '6 months of ChatGPT Pro & Codex. For open-source devs', row: '6 months of ChatGPT Pro', url: 'https://openai.com/form/codex-for-oss/', lb: '#111113', bg: '#111112', sh: '#202022' },
+  { id: 'gemini', name: 'Gemini Pro', tag: '1 YEAR', line: '1 year of Google AI Pro. For students, ends Dec 31', row: '1 year of Google AI Pro', url: 'https://gemini.google/students/', lb: '#101a44', bg: '#0a0d24', sh: '#161d40' },
+  { id: 'ybqs', name: 'YBQS Token', tag: 'TOKEN', line: 'Open the YBQS token page', row: 'YBQS · Token page', url: 'https://www.ybqs.cn/token/', lb: '#e2f4ee', bg: '#287963', sh: '#153e35', card: false },
+];
+const arrow = '<svg class="o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>';
+const lock = '<svg class="c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg>';
+const geminiOver = () => Date.now() > GEMINI_END;
+if (geminiOver()) { OFFERS[2].line = '1 year of Google AI Pro. For students'; OFFERS[2].row = 'Google AI Pro, 1 year · students'; }
+
+// state
+const fresh = () => ({ t0: Date.now(), step: 1, link: '', ok1: 0, ok2: 0, fast: 0, tap: 0, seen: [] });
+let st = fresh(), expired = false;
+try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && s.t0 && Date.now() - s.t0 < WIN && Date.now() >= s.t0) st = Object.assign(fresh(), s); else if (s && s.t0) expired = true; } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+save(); if (expired) track('expired', 'load');
+
+// the cards and the rows
+$('#offers').innerHTML = OFFERS.filter((o) => o.card !== false).map((o, i) => `<a class="of${o.ink ? ' ink' : ''}" href="${o.url}" target="_blank" rel="noopener" data-o="${o.id}" style="--bg:${o.bg};--sh:${o.sh}">${ART('ul-' + o.id) ? `<img src="${ART('ul-' + o.id)}" alt="" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async">` : ''}<span class="tg">${o.tag}</span><b>${o.name}</b><small>${o.line}</small><span class="ld">${lock}<i class="c">Locked</i><i class="o">Open</i>${arrow}</span></a>`).join('');
+$('#brands').innerHTML = OFFERS.map((o) => `<span style="--lb:${o.lb}"><img src="${LOGO(o.id)}" alt=""></span>`).join('') + '<small>Anthropic, OpenAI, Google & YBQS</small>';
+$('#ls').innerHTML = OFFERS.map((o) => `<a class="row" href="${o.url}" target="_blank" rel="noopener" data-o="${o.id}" style="--lb:${o.lb}"><span class="lg"><img src="${LOGO(o.id)}" alt=""></span><span><b>${o.name}</b><small>${o.row}</small></span><span class="go2">Open${arrow.replace(' class="o"', '')}</span></a>`).join('');
+
+// the clock
+const pad = (n) => String(n).padStart(2, '0');
+function tick() {
+  let left = st.t0 + WIN - Date.now();
+  if (left <= 0) { st = fresh(); save(); track('expired', 'clock'); go(1, true); left = WIN; }
+  const s = Math.floor(left / 1000), h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60, x = s % 60;
+  $('#hh').textContent = pad(h); $('#mm').textContent = pad(m); $('#ss').textContent = pad(x);
+  $$('[data-clock]').forEach((e) => { e.textContent = `${pad(h)}:${pad(m)}:${pad(x)}`; });
+  $('.cd3').classList.toggle('low', h < 1);
+}
+
+// steps
+const done = () => st.ok1 + st.ok2 + (st.seen.length ? 1 : 0);
+function go(n, quiet) {
+  st.step = n; save();
+  $$('.st').forEach((e) => { const on = +e.dataset.s === n; e.hidden = !on; if (on && !quiet) { e.classList.remove('in'); void e.offsetWidth; e.classList.add('in'); } });
+  $$('.bar i').forEach((e, i) => { e.className = i < n - 1 || (i === 2 && st.seen.length) ? 'on' : i === n - 1 ? 'cur' : ''; });
+  $('#sk').textContent = n === 3 ? 'Unlocked' : `Step ${n} of 3`; $('#dn').textContent = `${done()} of 3 done`; $('#bk').hidden = n === 1;
+  $('#ckl').textContent = n === 3 ? 'Your links lock again in' : 'Finish the steps in';
+  const unl = st.ok1 && st.ok2; document.documentElement.classList.toggle('unl', !!unl);
+  if (n === 1) { $('#lnk').value = st.link; check(false); }
+  if (n === 2) paint2();
+}
+
+// step 1: the link of THE post (build.py sets POSTS). Every copy of it passes, from any phone, app or computer: only the post number counts,
+// so the tail (?s=20, ?s=46&t=..., ?t=...&s=19, /photo/1) never matters. Also twitter.com, mobile. / m. / www., fxtwitter / vxtwitter / fixupx,
+// x.com/i/status/..., /i/web/status/..., no https, capital letters, text around the link, an encoded link, hidden characters a keyboard adds, the bare number.
+// A newer post from the same account passes too: when a post is edited, X gives it a new number.
+const HANDLE = 'chenpuqi1'.toLowerCase();
+const newer = (a, b) => (a.length !== b.length ? a.length > b.length : a > b);
+function parse(s) {
+  s = String(s || '').replace(/[\u200B-\u200D\u2060\uFEFF]/g, '').replace(/\u00A0/g, ' ').trim(); if (!s) return { e: '' };
+  if (/%2F/i.test(s)) try { s = decodeURIComponent(s); } catch (e) {}
+  const u = s.match(/(?:^|[^a-z0-9.-])(?:[a-z0-9-]+\.)?(?:x|twitter)\.com\/([A-Za-z0-9_]{1,15})\/?(?:[?#]\S*)?$/i);
+  if (u && u[1].toLowerCase() === HANDLE) return { ok: 1 };
+  if (u) return { e: 'other' };
+  return { e: 'nolink' };
+}
+const SAY = { other: "That's a different profile. Open @chenpuqi1's profile above & copy its link", nolink: 'Paste the profile link: x.com/chenpuqi1' };
+let bad = '';
+function check(loud) {
+  const v = $('#lnk').value, r = parse(v), f = $('#fld'), m = $('#m1');
+  f.classList.toggle('ok', !!r.ok); f.classList.toggle('bad', !!r.e && loud); $('#n1').disabled = !r.ok;
+  if (r.ok) { m.className = 'msg ok'; m.textContent = 'Profile found'; if (!st.ok1) { st.ok1 = 1; track('sec1'); if (r.how) track('paste', r.how); } st.link = v.trim().slice(0, 200); save(); $('#dn').textContent = `${done()} of 3 done`; return true; }
+  m.className = 'msg' + (r.e && loud ? ' bad' : ''); m.textContent = r.e && loud ? SAY[r.e] : '';
+  if (r.e && loud && r.e !== bad) { bad = r.e; track('bad', r.e); }
+  if (st.ok1 && !r.ok) { st.ok1 = 0; st.ok2 = 0; save(); }
+  return false;
+}
+let auto = 0;
+const next1 = (wait) => { clearTimeout(auto); auto = setTimeout(() => { if (st.step === 1 && check(true)) go(2); }, wait); };
+$('#lnk').addEventListener('input', () => { clearTimeout(auto); const ok = check(false); if (ok) next1(650); else auto = setTimeout(() => check(true), 700); });
+$('#lnk').addEventListener('paste', () => setTimeout(() => { if (check(true)) { track('paste', 'keys'); next1(650); } }, 0));
+$('#lnk').addEventListener('blur', () => check(true));
+$('#lnk').addEventListener('keydown', (e) => { if (e.key === 'Enter' && check(true)) go(2); });
+$('#n1').addEventListener('click', () => { if (check(true)) go(2); });
+$('#pst').addEventListener('click', async () => {
+  try { const t = await navigator.clipboard.readText(); $('#lnk').value = t; if (check(true)) { track('paste', 'ok'); next1(650); } else track('paste', 'other'); }
+  catch (e) { $('#lnk').focus(); const m = $('#m1'); m.className = 'msg'; m.textContent = 'Tap the box & paste your link there'; track('paste', 'no'); }
+});
+
+// step 2: a tap on Follow, a trip to X, back after MIN seconds or more
+let tap = 0, away = false, fb = 0, taps = 0;
+function paint2(state, secs) {
+  const b = $('#fol'), m = $('#m2'), l = $('#fl');
+  b.classList.toggle('wait', state === 'wait'); m.className = 'msg'; m.textContent = '';
+  if (st.ok2) { b.removeAttribute('target'); b.setAttribute('href', '#'); b.dataset.next = 1; l.textContent = 'Continue'; m.className = 'msg box ok'; m.textContent = 'Thanks for the follow. Your links are open'; $('#man').hidden = true; return; }
+  b.setAttribute('href', 'https://x.com/intent/follow?screen_name=chenpuqi1'); b.setAttribute('target', '_blank'); delete b.dataset.next;
+  l.textContent = state === 'wait' ? 'Waiting for you on X' : st.fast ? 'Follow again' : 'Follow @chenpuqi1';
+  if (state === 'fast') { m.className = 'msg box'; m.textContent = `Too fast: you were back in ${secs < 1 ? 'under a second' : Math.round(secs) + ' s'}. Follow on X first, then come back here`; }
+  $('#man').hidden = !(st.fast >= 2 || state === 'stuck');
+}
+function pass(how) { if (st.ok2) return; st.ok2 = 1; st.tap = 0; save(); track('sec2'); track('pass', how); paint2(); setTimeout(() => { if (st.step === 2) go(3); flash(); }, 900); }
+function back() {
+  if (!tap || st.step !== 2 || st.ok2) return; const s = (Date.now() - tap) / 1000;
+  if (!away) return; tap = 0; away = false; clearTimeout(fb);
+  if (s >= MIN) pass('away'); else { st.fast++; save(); track('fast', s.toFixed(1)); paint2('fast', s); }
+}
+$('#fol').addEventListener('click', (e) => {
+  if ($('#fol').dataset.next) { e.preventDefault(); go(3); return; }
+  tap = Date.now(); away = false; st.tap = tap; save(); track('follow', ++taps); paint2('wait');
+  clearTimeout(fb); fb = setTimeout(() => { if (tap && !away && !st.ok2) paint2('stuck'); }, 12000);
+});
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') { if (tap) away = true; } else back(); });
+addEventListener('blur', () => { if (tap) away = true; }); addEventListener('focus', () => setTimeout(back, 60));
+addEventListener('pageshow', (e) => { if (e.persisted && tap) { away = true; back(); } });
+$('#man').addEventListener('click', () => { track('manual', st.fast); pass('manual'); });
+// came back to a fresh page (the in-app browser can reload it): the trip to X counts
+if (st.step === 2 && st.tap && !st.ok2) { tap = st.tap; away = true; setTimeout(back, 0); }
+
+// step 3 and the cards
+function flash() { $$('.of').forEach((e, i) => setTimeout(() => { e.classList.remove('flash'); void e.offsetWidth; e.classList.add('flash'); }, i * 140)); }
+document.addEventListener('click', (e) => {
+  const t = e.target.closest('[data-t]'); if (t) track(t.dataset.t, t.getAttribute('href') || '');
+  const o = e.target.closest('a[data-o]'); if (!o) return;
+  if (!(st.ok1 && st.ok2)) { e.preventDefault(); track('locked', o.dataset.o); $('#wz').scrollIntoView({ behavior: 'smooth', block: 'start' }); const w = $('#wz'); w.classList.remove('nudge'); void w.offsetWidth; w.classList.add('nudge'); return; }
+  const first = !st.seen.length; if (!st.seen.includes(o.dataset.o)) st.seen.push(o.dataset.o); save();
+  track('open', `${o.dataset.o}:${o.classList.contains('row') ? 'steps' : 'card'}`); if (first) track('sec3');
+  $$(`.row[data-o="${o.dataset.o}"]`).forEach((r) => r.classList.add('seen')); go(3, true);
+});
+$('#bk').addEventListener('click', () => { track('back', st.step); go(Math.max(1, st.step - 1)); });
+$$('.row').forEach((r) => r.classList.toggle('seen', st.seen.includes(r.dataset.o)));
+
+// the page may be an old copy (a tab opened before the post went out, the back button, a post edited later): ask the server which post counts now
+function syncPost() {
+  fetch('./post.json', { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).then((j) => {
+    const ids = j && Array.isArray(j.posts) ? j.posts.filter((x) => /^\d{5,25}$/.test(x)) : [];
+    if (!ids.length || !/^https:\/\/x\.com\/\w{1,15}\/status\/\d{5,25}$/.test(j.url)) return;
+    const was = POSTS.join() + $('a[data-t="post"]').href;
+    POSTS.splice(0, POSTS.length, ...ids); $$('a[data-t="post"]').forEach((a) => { a.href = j.url; });
+    if (was !== POSTS.join() + j.url && st.step === 1 && $('#lnk').value) check(true);
+  }).catch(() => {});
+}
+// 个人主页版本固定使用 chenpuqi1，不同步原站帖子配置。
+go(st.ok1 && st.ok2 ? 3 : st.ok1 && st.step >= 2 ? 2 : 1, true); tick(); setInterval(tick, 1000);
+
+</script>
+
+</body>
+</html>
